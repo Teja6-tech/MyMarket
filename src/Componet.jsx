@@ -4,7 +4,7 @@ function Component(){
     <>
        <div id="f">
        <div >
-           <img src="https://th.bing.com/th/id/OIP.edGXP6Pw6puE3jnvlpHAwwHaEc?w=286&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="error"/>
+           <img src="https://th.bing.com/th/id/OIP.edGXP6Pw6puE3jnvlpHAwwHaEc?w=286&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="https://th.bing.com/th/id/OIP.edGXP6Pw6puE3jnvlpHAwwHaEc?w=286&h=180&c=7&r=0&o=7&pid=1.7&rm=3"/>
            <div class="ap">
            <p>Apple</p>
             <p><Link to="/mycart" style={{textDecoration: 'none'}}>Buy</Link></p>
