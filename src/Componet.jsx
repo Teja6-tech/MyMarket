@@ -4,7 +4,7 @@ function Component(){
     <>
        <div id="f">
        <div >
-           <img src="./fruits/apple.jpg" alt="error"/>
+           <img src="fruits/apple.jpg" alt="error"/>
            <div class="ap">
            <p>Apple</p>
             <p><Link to="/mycart" style={{textDecoration: 'none'}}>Buy</Link></p>
